@@ -1,0 +1,51 @@
+{
+  "name": "cytronic",
+  "version": "0.1.0",
+  "description": "JavaScript client for the Cytronic REST API, with TypeScript types",
+  "license": "MIT",
+  "author": "Cytronic",
+  "homepage": "https://docs.cytronic.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cytronic-ai/cytronic-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cytronic-ai/cytronic-node/issues"
+  },
+  "keywords": [
+    "cytronic",
+    "fulfillment",
+    "warehouse",
+    "orders",
+    "api",
+    "sdk"
+  ],
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
