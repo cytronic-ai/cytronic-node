@@ -8,13 +8,11 @@ JavaScript client for the [Cytronic API](https://docs.cytronic.ai) v1, with Type
 
 ## Install
 
-Install from GitHub until the package is on npm:
-
 ```bash
-npm install github:cytronic-ai/cytronic-node
+npm install "github:cytronic-ai/cytronic-node#semver:^0.1.0"
 ```
 
-Add `#<tag>` or `#<commit>` to pin a version.
+This takes the newest 0.1 release. Every version is on the [releases page](https://github.com/cytronic-ai/cytronic-node/releases). Use `#v0.1.0` for an exact version.
 
 ## Keep the token on a server
 
